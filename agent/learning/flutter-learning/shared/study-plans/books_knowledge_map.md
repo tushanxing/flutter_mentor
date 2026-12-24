@@ -3,7 +3,7 @@
 > 目的：**把 11 本书的真实目录提取出来，按「Flutter 知识体系」而非「单本书边界」组织**，让每块知识都能定位到「哪本书哪章」。
 > 提取方式：2026-09-05 用脚本实测读取各 epub/pdf/azw3 目录（非凭印象），中文注释保留原书用词。
 > 关联文件：`books_resource_map.md`（书目角色）、`flutter_skills_map.md`（技能全景打勾图）、`curriculum.md`（D 段主线 Day 路线）、`zerobasis_track_plan.md`（**B 段基础营**：零基础 Dart+工具链地基，正典教材 ⑦ch3）、`contribution_standard.md`（**C 段贡献者**：真实仓库提 PR 毕业标准）、`flutter_roadmap_full.md`（三段总路线）
-> ⚠️ 本文件是「原料索引」中的**第 ③ 路（讲法索引）**：学某主题时来这里查哪本书哪章，取「怎么讲、按什么顺序、学员容易在哪错」；它不是学习顺序本身，也**不作为机制或代码依据**——事实由 ① 本机 SDK（`shared/tools/sdk_symbol.py`，给 `文件:行号` 与报错原文）和 ② 官方文档（`viking://user/flutter_mentor/resources/flutter-docs/`）确定。
+> ⚠️ 本文件是「原料索引」：学某主题时来这里查哪本书哪章，不是学习顺序本身。
 
 ---
 

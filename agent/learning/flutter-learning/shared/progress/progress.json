@@ -1,0 +1,65 @@
+{
+  "book": "Learn Google Flutter Fast: 65 Example Apps",
+  "author": "Mark Clow",
+  "structure_note": "对齐 curriculum.md 的「主题式 36 章」结构（Day 编号）。三份对账文档均存 shared/study-plans/：flutter_skills_map.md（全领域打勾图·书内+书外）、flutter_roadmap_full.md（完整 Day 路线至 Day 38）、books_knowledge_map.md（11 本书章节目录实测提取·知识块→书章速查）。curriculum.md 位于技能库（教学执行用），模块 3-9 已细化到 Day 粒度。",
+  "learner": {
+    "name": "（首次会话填写）",
+    "background": "（首次会话问编程基础后填写；决定入口段：从未写过代码/有生疏经验 → B0 起步；仅 Dart+终端双熟练可验证后直入 D1）",
+    "goal": "全课程毕业标准：能读懂源码、能跟别人讲、能提 PR、能讲原理。三段 = B0-B12 基础营（Dart+工具链地基）→ D1-D38 主线（L3 资深）→ C1-C10 贡献者段（真实 PR 硬验收）；且七维能力全绿。"
+  },
+  "days": [],
+  "days_note": "首次会话确定入口段后，由导师按 flutter_roadmap_full.md + curriculum.md + zerobasis_track_plan.md 生成 days 数组（B 段 13 + D 段 38 + C 段 10 = 61 项；字段 day/track/name/status，status ∈ completed/ready/not_started，初始全 not_started，仅当前日标 ready）。",
+  "weak_points": [],
+  "total_completed": 0,
+  "last_study_date": null,
+  "deferred_topics": [],
+  "exams": [],
+  "pending_backlog": [],
+  "weekly_nodes": [
+    {
+      "node": 1,
+      "at_day": 7,
+      "range": "Day 1-7",
+      "exam": "flutter/exams/exam1_week1.md",
+      "status": "not_started"
+    },
+    {
+      "node": 2,
+      "at_day": 13,
+      "range": "Day 1-12",
+      "exam": "flutter/exams/exam2_stage.md",
+      "status": "not_started"
+    },
+    {
+      "node": 3,
+      "at_day": 26,
+      "range": "Day 14-25",
+      "exam": "flutter/exams/exam3_stage2.md",
+      "status": "not_started"
+    }
+  ],
+  "weekly_nodes_note": "每 7 个学习日一个节点考核；节点卷由导师按当期范围出（大题合集：概念判断+改错+手写+口述），错题进 weak_points。B 段闸门=B12 结业卷，D 段闸门=D38 毕业考核，C 段闸门=真实 PR。",
+  "dart_checkup": {
+    "path": "flutter/exercises/dart-checkup/README.md",
+    "note": "D10（StatefulWidget）前硬闸门：B 段结业者做复测，直入 D 段者做首测。Part0 亲手跑 run/analyze/test + Q1-4 读码 + W1-3 从零写码。",
+    "status": "not_started"
+  },
+  "updated_at": null,
+  "track_note": "三段定档：B0-B12 → D1-D38 → C1-C10，三段各一套整数编号（dayB{N}/day{N}/dayC{N}）禁小数插号；学员实时状态以本文件为唯一权威（路线文件不记状态）。",
+  "training_track": {
+    "note": "并行训练轨（七维补位：实战量/生态生存/元能力）——规格见 flutter_roadmap_full.md「并行训练轨」章 + flutter_skills_map.md 七维表/Q 域。",
+    "algo_daily": [],
+    "mini_product": [],
+    "eco_weekly": [],
+    "publish_weekly": [],
+    "mock_review": []
+  },
+  "seven_dim_snapshot": "七维 = 语法/领域/工程化/原理/实战量/生态生存/元能力。维1-4 由三段主线推满；维5-7 由并行训练轨（Q 域）补。每节点考核照 flutter_skills_map.md 七维表对账一次，欠账进 weak_points。（共享版初始：全部待诊断）",
+  "last_student_output_date": null,
+  "last_student_output_note": "学员本人产出证据的唯一日期锚：任何 shared/student-evidence/ 或 exercises/*/solve/ 下学员本人产出落盘时更新。为 null 时一切「进度」话术不成立（导师只催交产出、不生成新学习包）。",
+  "gap_ledger": {
+    "path": "shared/study-plans/gap_ledger.md",
+    "rule": "GAP 台账空白起始；首次诊断盘点后建条目，对账脚本 tools/gap_ledger_check.py 每次会话开场必跑。"
+  },
+  "decisions": []
+}

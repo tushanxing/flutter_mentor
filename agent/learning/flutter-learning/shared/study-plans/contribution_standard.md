@@ -64,7 +64,7 @@
 
 ## 六、产出规范（C 段特有）
 
-- 笔记：`D:/agent/learning/flutter/dayC{N}_study.md`，章节骨架沿用主线统一编号模板（l3-output-standard.md §二「统一章节模板」），第七节「💎 源码机制」在 C 段为每日强制且对象是**仓库工程结构本身**；
+- 笔记：`/Volumes/external/learning/flutter/dayC{N}_study.md`，章节骨架沿用主线统一编号模板（l3-output-standard.md §二「统一章节模板」），第七节「💎 源码机制」在 C 段为每日强制且对象是**仓库工程结构本身**；
 - 新增第十一节固定内容 =「本轮真实仓库操作记录」（命令、输出、链接——C 段没有模拟环境，一切操作落在真实 GitHub/真实仓库上，故「可复跑验证」= PR/issue/CI 链接可点）；
 - 材料与输出归档：`shared/contribution/`（每日子目录 `c{N}/`），自查题答案同规存 `shared/solutions/dayC{N}/`；
 - 外部动作纪律：任何向 GitHub 发起的写操作（开 PR、评论、推分支）**先给学习者确认文案再发**，导师不得代提。

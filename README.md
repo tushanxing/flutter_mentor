@@ -1,35 +1,31 @@
 # flutter_mentor
 
-0基础跟随ai学习flutter，从什么都 不知道，到能讲能改项目。
+一套可直接部署到 Hermes（或其他 Agent 平台）的 **Flutter 学习总导师 Agent 发行包**——0基础跟随 AI 学习 Flutter，从什么都不知道，到能讲能改项目。
 
-## 📂 study-plans/ —— 学习知识框架（空白起步状态）
+## 📦 仓库内容
 
-一套完整的打勾式 Flutter 学习知识框架：三段路线（B 基础营 → D 主线 38 天 → C 贡献者段）、124 个知识块的技能全景、11 本书的章节级索引、配套的产出规范与验收规则。**所有学习状态均为空白（⬜），差距账本为初始空册**——从零开始，学一块勾一块。
+全部在 [`agent/`](agent/) 下（✅ 共享版承诺：进度全新空白、无原学习者个人信息、无任何 API 凭据）：
 
-| 文档 | 作用 |
+| 目录/文件 | 作用 |
 |---|---|
-| [flutter_roadmap_full.md](study-plans/flutter_roadmap_full.md) | 三段课程总路线：B0-B12 基础营 → D1-D38 主线 → C1-C10 贡献者段 + 并行训练轨 |
-| [flutter_skills_map.md](study-plans/flutter_skills_map.md) | 技能全景图：A-Q 域 124 个知识块打勾对账表 + L3 深度规范 + 七维能力对账 |
-| [books_knowledge_map.md](study-plans/books_knowledge_map.md) | 书库知识块映射：学某个主题查哪本书哪一章（11 本教材章节级索引） |
-| [books_resource_map.md](study-plans/books_resource_map.md) | 多书搭配学习指南：每本书一句话定位 + 最佳使用场景 |
-| [zerobasis_track_plan.md](study-plans/zerobasis_track_plan.md) | B 段零基础基础营计划（命令行/Dart/工具链地基） |
-| [l3-output-standard.md](study-plans/l3-output-standard.md) | L3 资深深度产出规范（生成侧自检单） |
-| [contribution_standard.md](study-plans/contribution_standard.md) | C 段贡献者毕业标准（真实仓库 PR 硬验收） |
-| [gap_ledger.md](study-plans/gap_ledger.md) | 能力差距账本（空白初始状态，首次诊断后登记） |
+| [agent/hermes-profile/](agent/hermes-profile/) | **Agent 本体**：SOUL.md（核心系统提示词）、AGENTS.md（行为规范）、memories/（工作记忆 + 学习者画像空模板）、skills/（4 个导师技能：代码验证 / L3 学习包审计 / 教学知识库 / 课程路线） |
+| [agent/learning/](agent/learning/) | **课程数据区**：三段路线（B0-B12 基础营 → D1-D38 主线·L3 资深 → C1-C10 贡献者段）、124 知识块全景打勾图（状态已归零）、11 本书章节级索引、验收工具脚本、空白学习工作区 |
+| [agent/README-shared.md](agent/README-shared.md) | ★ **组装文档**：目录结构、在新 Agent 平台上的组装步骤、路径配置（必做） |
+| [agent/NO-BOOKS-FALLBACK.md](agent/NO-BOOKS-FALLBACK.md) | 无书降级规范：三档能力对照（有全书 / 无主教材 / 只有 SDK+文档）、自建 OpenViking 知识库步骤 |
+| [agent/SPEC-CLARIFICATIONS.md](agent/SPEC-CLARIFICATIONS.md) | 规范澄清：干净环境端到端试运行产出的 5 条裁决 |
 
-状态图例：✅ 已学并通过验证 ｜ 🟡 学过但欠账/未复测 ｜ 🔵 学习中 ｜ ⬜ 未学/计划 ｜ 📖 补充/进阶
+## 🚀 快速启动（新 Hermes）
 
-## 🔗 书籍与源代码（不随库分发）
+1. 克隆本仓库，把 `agent/hermes-profile/` 下的内容拷入目标 profile 目录（AGENTS.md、SOUL.md、memories/、skills/）。
+2. 把 `agent/learning/` 放到可读写位置作为学习区；按 [README-shared.md](agent/README-shared.md) 第三节全局替换两个占位：`/Volumes/external/learning` → 你的学习区根目录，`<flutter-sdk>` → Flutter SDK 根目录。
+3. 安装 Flutter SDK（≥3.38）后开新会话——导师首次对话会初始化 progress.json（61 天全 not_started）、按 USER.template.md 建学习者画像，并判定入口段（零基础从 B0 起步）。
 
-书籍与框架源码请走官方渠道：
+**没有 11 本教材也能开学**：见 [NO-BOOKS-FALLBACK.md](agent/NO-BOOKS-FALLBACK.md)——B 档（只有 SDK+官方文档）即可支撑 B0-B12 与 D 段前半，开源《Flutter 实战·第二版》可顶主教材。
 
-- Flutter 框架源码：<https://github.com/flutter/flutter>
-- 官方文档：<https://docs.flutter.dev>（源码 <https://github.com/flutter/website>）
-- Dart 语言：<https://dart.dev>
+## 📚 书籍与源代码（不随库分发）
+
+书籍内容与框架源码因版权不随仓库分发（详见 NO-BOOKS-FALLBACK.md 顶部版权说明），请走官方渠道：
+
+- Flutter 框架源码：<https://github.com/flutter/flutter> ｜ 官方文档：<https://docs.flutter.dev> ｜ Dart：<https://dart.dev>
 - 《Flutter 实战·第二版》开源中文书：<https://book.flutterchina.club/>
-- 11 本主教材完整书单见 [books_knowledge_map.md](study-plans/books_knowledge_map.md) §一，请通过正规渠道购买或借阅
-
-## 📝 阅读说明
-
-- 文中出现的本机路径（`D:/agent/...`、`shared/...`、`viking://...`）与配套文件（progress.json、curriculum.md、tools/ 脚本等）是作者私有学习环境的痕迹，不随本仓库分发，不影响框架阅读。
-- 文中 `GAP-xx` 是差距账本的编号规则，首次诊断登记后才产生具体条目。
+- 11 本主教材完整书单与章节索引：`agent/learning/flutter-learning/shared/study-plans/books_knowledge_map.md`

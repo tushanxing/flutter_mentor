@@ -99,8 +99,8 @@
    - **只写行号不贴码 = 不合格**，等同「书里说」。
 2. **对照册必须用工具生成，禁止手写**：
    ```bash
-   python3 D:/agent/learning/flutter-learning/shared/tools/extract_refs.py \
-           D:/agent/learning/flutter/day{N}_study.md --emit
+   python3 /Volumes/external/learning/flutter-learning/shared/tools/extract_refs.py \
+           /Volumes/external/learning/flutter/day{N}_study.md --emit
    ```
    该工具会 ① 从本机 SDK 磁盘**逐字**抽出每处引用的真实源码 ② **校验行号真实性**（超范围/空区间/文件不存在都会报）③ 按文件分组并标注「这段在解释笔记的哪一句话」。**手写源码片段 = 幻觉风险，禁止。**
 3. **代码块里的行号前缀格式统一 `   51| 代码`**（磁盘真实行号 + `|`），并在笔记里教一次「`51|` 不是代码的一部分，只看 `|` 右边；核对用 `sed -n '起,止p' <文件>`」。
@@ -110,8 +110,8 @@
    > **事故**：导师按本铁律给 day9 补 `SliverChildBuilderDelegate` 源码时，**凭行号「推想」了代码**——写成 `((context, index) { return itemBuilder(...); }, …)`，实际磁盘是直接传 `itemBuilder`；还给 children 版多加了一行磁盘上没有的 `findChildIndexCallback`。**贴码铁律防住了「只写行号」，却没防住「凭记忆写码」**。
    > **结论：光靠人遵守规范不够，必须机器校验。**
    ```bash
-   python3 D:/agent/learning/flutter-learning/shared/tools/verify_inline_code.py \
-           D:/agent/learning/flutter/day{N}_study.md
+   python3 /Volumes/external/learning/flutter-learning/shared/tools/verify_inline_code.py \
+           /Volumes/external/learning/flutter/day{N}_study.md
    ```
    该工具剥掉 `NNN|` 前缀，把笔记里每个「声称来自 `file.dart:N-M`」的 ```dart 块与磁盘**逐字比对**（允许行尾中文注释、允许标了「节选」的省略），报 `CONTENT_MISMATCH`（内容不符）/ `RANGE_INCOMPLETE`（声称区间却没贴全）。**贴码时一律 `sed -n '起,止p' <SDK文件>` 复制真实输出，不许手打。** 节选就在来源注释里写「节选」二字。
 7. **自检单第 9 项 = 两个工具都过**：`extract_refs.py`（行号真实性，0 处假行号）+ `verify_inline_code.py`（内联码逐字一致，0 处 MISMATCH）；裸引用数 = 0 或全部有对照册落点（表格/依据/欠账区等查阅性引用可只落对照册，口述必考的机制段落必须内联）。两者已接进 `verify_day_package.sh` 的「①b 贴码铁律」段，交付前自动跑。
@@ -149,7 +149,7 @@
 | 用途 | 工具 |
 |------|------|
 | 书原文 | OpenViking：`viking_search`（带 `scope`）语义检索 / `viking_read` 精读（`viking://user/flutter_mentor/resources/flutter/`） |
-| SDK 源码 | 本机 `C:/app/flutter/packages/flutter/lib/src/`（**行号权威**）；语义定位用 `viking://user/flutter_mentor/resources/flutter-framework/lib/`（切片版本未与本机 3.50.2 比对，行号不以它为准） |
+| SDK 源码 | 本机 `<flutter-sdk>/packages/flutter/lib/src/`（**行号权威**）；语义定位用 `viking://user/flutter_mentor/resources/flutter-framework/lib/`（切片版本未与本机 3.50.2 比对，行号不以它为准） |
 | 探针方法 | 技能 `flutter-code-verification`（`references/framework-behavior-probes.md`）+ `flutter-mentor-knowledge`（`references/verified-flutter-behaviors.md`） |
 | 学员掌握度验收 | `flutter_skills_map.md`「掌握深度规范」+ 💎 核心块清单 |
 | 教学流程/校对/落盘 | 技能 `flutter-study-plan` | 

@@ -2,7 +2,7 @@
 
 > **本册只管「学员能力缺口」，不是 bug 账**——`shared/contribution/` 下的 backlog 账（进入 C 段后建立）管仓库 issue 候选，两册不混用。
 > 补口 = 三层：①机制（规则文件里的条文，指针写在本册）②产物（学习包/工具/目录，落盘路径写在本册）③**学员动作（只有学习者本人的可验证产出能把状态翻成 closed——导师代做一律无效，状态最多到 partial）**。
-> 机器对账：`python3 D:/agent/learning/flutter-learning/shared/study-plans/tools/gap_ledger_check.py`（扫产物目录出证据）；每次导师会话开场读本册，发现文档与实况不符当场改状态并注明日期。
+> 机器对账：`python3 /Volumes/external/learning/flutter-learning/shared/study-plans/tools/gap_ledger_check.py`（扫产物目录出证据）；每次导师会话开场读本册，发现文档与实况不符当场改状态并注明日期。
 >
 > ⚠️ **共享版说明**：本册为**空白起始态**——登记表在导师对学习者做完首次诊断盘点后建立。下方「能力维度参考清单」是原课程沉淀出的诊断框架，供建册时对照取用。
 

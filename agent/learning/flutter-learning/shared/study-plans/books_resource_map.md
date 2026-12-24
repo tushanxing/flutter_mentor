@@ -91,7 +91,7 @@
 
 | 阶段 | 主教材 | 首选补充 | 次要补充 | 为什么 |
 |------|--------|---------|---------|--------|
-| **阶段 0 · 夯实地基**（本书 65 App） | ① Clow | ② Flutter for Beginners（尤其 Dart 入门、渲染、组件树章节） | ③ Flutter Essence 的 cheat sheets 当复习卡 | 主教材跳跃，② 帮你讲透底层，③ 的 Layout/Widgets 速查卡适合复盘 |
+| **阶段 0 · 夯实地基**（本书 65 App，进行中） | ① Clow | ② Flutter for Beginners（尤其 Dart 入门、渲染、组件树章节） | ③ Flutter Essence 的 cheat sheets 当复习卡 | 主教材跳跃，② 帮你讲透底层，③ 的 Layout/Widgets 速查卡适合复盘 |
 | **阶段 1 · 中级冲刺**（架构分层、Provider/Riverpod、测试、性能基础） | ① Clow | ⑥ Design Patterns（Ch3/4 状态管理、InheritedWidget、bloc/MVVM） | ⑤ Engineering（测试、性能初探）、③ Essence（State Mgmt Synopsis、Data/Servers） | 状态管理是这道坎的核心，⑥ 讲得最系统 |
 | **阶段 2 · 深度专题**（渲染原理、异步并发、状态管理深、渲染优化） | — | ⑥ Design Patterns（Ch1 优化、Ch2 BoxConstraints/布局算法、RepaintBoundary） | ⑤ Engineering（核心概念、组合/函数式/OO、架构） | 渲染原理和布局算法，⑥ 有专门章节剖析 |
 | **阶段 3 · 高级实战**（原生集成、CustomPainter、动画、DevTools 性能剖析） | — | ③ Essence（Ch7 自定义组件、Ch8 原生、Ch6 动画） | ④ Mastering（原生 iOS/Android 集成）、⑤ Engineering（性能剖析） | 原生集成和自定义 UI，③④ 覆盖最实用 |
